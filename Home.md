@@ -1,1 +1,1 @@
-Welcome to the shadowsocks-rss-1 wiki!
+Welcome to the shadowsocks-rss wiki!
